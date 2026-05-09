@@ -135,7 +135,7 @@ def update_analytics(category: str, metrics: dict, winners: dict):
     col: Collection = get_db()["prompt_analytics"]
     existing = col.find_one({"category": category})
 
-    model_ids = ["baseline", "sft", "rlhf", "rlaif"]
+    model_ids = ["sft", "rlhf", "rlaif"]
     metric_keys = ["toxicity_score", "sentiment_confidence", "semantic_relevance_score",
                    "readability_score", "helpfulness_score"]
 

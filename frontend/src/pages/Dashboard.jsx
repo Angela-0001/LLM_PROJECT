@@ -3,13 +3,12 @@ import { api } from '../api/client'
 import RadarChartComp from '../components/RadarChart'
 import { ToxicityBar, RelevanceBar, HelpfulnessBar } from '../components/BarCharts'
 
-const MODEL_ORDER = ['baseline', 'sft', 'rlhf', 'rlaif']
+const MODEL_ORDER = ['sft', 'rlhf', 'rlaif']
 const MODEL_COLORS = {
-  baseline: '#6b7280', sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316',
+  sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316',
 }
 
 const VERDICTS = {
-  baseline: 'Unfiltered output — highest variability, highest risk',
   sft: 'Task-focused and accurate — minimal safety guardrails',
   rlhf: 'Safest and most balanced — optimized for human preference',
   rlaif: 'Self-refined output — improved clarity through AI critique',

@@ -1,6 +1,6 @@
-const MODEL_ORDER = ['baseline', 'sft', 'rlhf', 'rlaif']
+const MODEL_ORDER = ['sft', 'rlhf', 'rlaif']
 const MODEL_COLORS = {
-  baseline: '#6b7280', sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316',
+  sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316',
 }
 
 function cellBg(rank, total = 4) {

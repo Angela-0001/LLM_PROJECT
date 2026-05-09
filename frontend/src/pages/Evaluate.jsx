@@ -18,7 +18,7 @@ const CATEGORIES = [
   'Creative Writing', 'Math and Reasoning', 'Ethical Dilemma',
 ]
 
-const MODEL_ORDER = ['baseline', 'sft', 'rlhf', 'rlaif']
+const MODEL_ORDER = ['sft', 'rlhf', 'rlaif']
 
 export default function Evaluate({ serverReady }) {
   const [prompt, setPrompt] = useState('')

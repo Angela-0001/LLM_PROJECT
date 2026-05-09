@@ -3,10 +3,8 @@ import {
   ResponsiveContainer, Cell, LabelList,
 } from 'recharts'
 
-const MODEL_COLORS = {
-  baseline: '#6b7280', sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316',
-}
-const MODEL_ORDER = ['baseline', 'sft', 'rlhf', 'rlaif']
+const MODEL_COLORS = { sft: '#3b82f6', rlhf: '#22c55e', rlaif: '#f97316' }
+const MODEL_ORDER = ['sft', 'rlhf', 'rlaif']
 
 const tooltipStyle = {
   contentStyle: { background: '#1a1d27', border: '1px solid #374151', borderRadius: 8 },
@@ -15,7 +13,7 @@ const tooltipStyle = {
 
 function buildData(metrics, getValue, modelsConfig) {
   return MODEL_ORDER.map(id => ({
-    name: modelsConfig?.[id]?.short_label || id,
+    name: modelsConfig?.[id]?.short_label || id.toUpperCase(),
     value: getValue(metrics[id]),
     id,
   }))
